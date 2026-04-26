@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bike Showroom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🏍 Bike Showroom</h1>
+
+  <!-- Search -->
+  <input type="text" id="search" placeholder="Search bike..." onkeyup="searchBike()">
+
+  <!-- Bike Cards -->
+  <div id="bikes"></div>
+
+  <!-- Booking Form -->
+  <div id="formContainer" class="hidden">
+    <h2>🛒 Book Bike</h2>
+    <input type="text" id="name" placeholder="Enter Name"><br>
+    <input type="text" id="phone" placeholder="Enter Phone"><br>
+
+    <h3>💳 Payment Method</h3>
+    <select id="payment">
+      <option>UPI</option>
+      <option>Card</option>
+      <option>Cash</option>
+    </select><br><br>
+
+    <button onclick="confirmBooking()">Confirm Booking</button>
+  </div>
+
+  <h2 id="message"></h2>
+
+  <script src="script.js"></script>
+</body>
+</html>
